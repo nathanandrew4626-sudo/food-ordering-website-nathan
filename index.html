@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nathan’s Food Ordering Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <h1 id="mainGreeting">Welcome to Nathan’s Food Ordering Website</h1>
+      <p>Order your favourite meals with a personalised experience.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="personalisation">
+      <h2>Personalise Your Experience</h2>
+
+      <form id="personalForm">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="cuisine">Favourite Cuisine</label>
+        <select id="cuisine">
+          <option value="">Select cuisine</option>
+          <option value="Italian">Italian</option>
+          <option value="Asian">Asian</option>
+          <option value="Sri Lankan">Sri Lankan</option>
+          <option value="Fast Food">Fast Food</option>
+        </select>
+
+        <label for="budget">Budget ($)</label>
+        <input type="number" id="budget" placeholder="Enter your budget">
+
+        <label for="spice">Spice Level</label>
+        <select id="spice">
+          <option value="">Select spice level</option>
+          <option value="Mild">Mild</option>
+          <option value="Medium">Medium</option>
+          <option value="Hot">Hot</option>
+        </select>
+
+        <div class="radio-group">
+          <p>Order Type</p>
+          <label><input type="radio" name="orderType" value="Delivery" checked> Delivery</label>
+          <label><input type="radio" name="orderType" value="Pickup"> Pickup</label>
+        </div>
+
+        <button type="button" id="applyBtn">Apply Preferences</button>
+      </form>
+    </section>
+
+    <section class="recommendation">
+      <h2>Your Personalised Recommendation</h2>
+      <div id="resultBox">
+        <p>Fill in your preferences to see your personalised meal recommendation.</p>
+      </div>
+    </section>
+
+    <section class="menu">
+      <h2>Popular Meals</h2>
+
+      <div class="menu-grid">
+        <article class="card">
+          <h3>Chicken Kottu</h3>
+          <p>Sri Lankan street food favourite.</p>
+          <span>$18</span>
+        </article>
+
+        <article class="card">
+          <h3>Margherita Pizza</h3>
+          <p>Classic Italian pizza with fresh toppings.</p>
+          <span>$20</span>
+        </article>
+
+        <article class="card">
+          <h3>Spicy Noodles</h3>
+          <p>Hot and tasty Asian-style noodles.</p>
+          <span>$16</span>
+        </article>
+
+        <article class="card">
+          <h3>Burger Meal</h3>
+          <p>Juicy burger served with fries.</p>
+          <span>$15</span>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nathan’s Food Ordering Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
